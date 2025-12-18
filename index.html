@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EXPECTO | Luxury Lookbook</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;600&family=Playfair+Display:ital,wght@0,400;0,700;1,400&display=swap"
+        rel="stylesheet">
+    <link rel="shortcut icon" href="./assets/imgs/WhatsApp Image 2025-12-17 at 10.03.48 PM.jpeg" type="image/x-icon">
+    <link rel="stylesheet" href="./assets/css/all.min.css">
+    <link rel="stylesheet" href="./assets/css/style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="logo">EXPECTO</div>
+        <div class="menu-toggle" id="mobile-menu" style="display: none; cursor: pointer; font-size: 1.5rem;">
+            <i class="fa-solid fa-bars"></i>
+        </div>
+        <ul class="nav-links" id="nav-list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#shop">Shop</a></li>
+            <li><a href="#">Lookbook</a></li>
+        </ul>
+        <div class="nav-icons">
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            <span><i class="fa-regular fa-user"></i></span>
+            <span><i class="fa-solid fa-cart-shopping"></i> (<span id="cart-count">0</span>)</span>
+        </div>
+    </nav>
+
+    <section class="hero">
+        <div class="side-left">
+            <div class="label">
+                <p>/ Expecto</p>
+                <p>Lookbook 2025</p>
+            </div>
+        </div>
+        <div class="arch-container">
+            <div class="arch-img"></div>
+            <h1 class="main-title">EXPECTO</h1>
+        </div>
+        <div class="side-right">
+            <p>Our latest collection inspired by you.</p>
+        </div>
+        <div class="scroll-icon"></div>
+    </section>
+
+    <section class="features reveal">
+        <div class="feature-item">
+            <h3>🌐 Worldwide Shop</h3>
+            <p>We don't limit our store, buy from wherever you are.</p>
+        </div>
+        <div class="feature-item">
+            <h3>⚓ Free Shipping</h3>
+            <p>On all your purchases over $200 USD.</p>
+        </div>
+        <div class="feature-item">
+            <h3>🔒 Secure Payment</h3>
+            <p>Your data is protected and your payments too.</p>
+        </div>
+    </section>
+
+    <header id="shop" class="shop-header reveal">
+        <p style="text-transform: uppercase; letter-spacing: 4px; font-size: 0.7rem; margin-bottom: 1rem;">Curated
+            Fashion</p>
+        <h1>The Shop</h1>
+        <ul class="category-filters">
+            <li class="active">All Pieces</li>
+            <li>Dresses</li>
+            <li>Essentials</li>
+            <li>Accessories</li>
+        </ul>
+    </header>
+
+    <main class="product-grid">
+        <article class="product-card reveal">
+            <div class="product-image-container">
+                <img src="./assets/imgs/Screenshot 2025-12-18 123808.png" alt="Silk Dress">
+            </div>
+            <div class="product-info">
+                <h3>Evening Silk Gown</h3>
+                <p class="product-price">$450.00</p>
+                <button class="add-to-cart" onclick="addToCart('Evening Silk Gown')">Add to Bag</button>
+            </div>
+        </article>
+
+        <article class="product-card reveal">
+            <div class="product-image-container">
+                <img src="./assets/imgs/T-1.png" alt="Linen Coat">
+            </div>
+            <div class="product-info">
+                <h3>Structured Linen Coat</h3>
+                <p class="product-price">$320.00</p>
+                <button class="add-to-cart" onclick="addToCart('Structured Linen Coat')">Add to Bag</button>
+            </div>
+        </article>
+
+        <article class="product-card reveal">
+            <div class="product-image-container">
+                <img src="./assets/imgs/Screenshot 2025-12-18 141226.png" alt="Wool Sweater">
+            </div>
+            <div class="product-info">
+                <h3>Organic Wool Knit</h3>
+                <p class="product-price">$185.00</p>
+                <button class="add-to-cart" onclick="addToCart('Organic Wool Knit')">Add to Bag</button>
+            </div>
+        </article>
+    </main>
+
+    <section class="features2 reveal">
+        <h3>GET IN TOUCH</h3>
+    </section>
+
+    <section id="contact" class="contact-section reveal">
+        <div class="contact-container">
+            <div class="contact-info">
+                <span class="subtitle">Enquiries</span>
+                <h2 class="contact-title">Connect with <br> <i>Expecto</i></h2>
+                <div class="info-details">
+                    <div class="info-item">
+                        <h4>Studio</h4>
+                        <p>124 Luxury Row, Maldives Boutique<br>Male, MV 20002</p>
+                    </div>
+                    <div class="info-item">
+                        <h4>Direct</h4>
+                        <p>concierge@expecto.com<br>+1 (800) LUX-EXPO</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                        <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                        <a href="#"><i class="fa-brands fa-vimeo-v"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="contact-form-wrapper">
+                <form id="contact-form">
+                    <div class="form-group">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="e.g. Julianne Moore" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="email@example.com" required>
+                    </div>
+                    <div class="form-group">
+                        <label>Subject</label>
+                        <select>
+                            <option>General Inquiry</option>
+                            <option>Order Support</option>
+                            <option>Press & Media</option>
+                            <option>Wholesale</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label>Your Message</label>
+                        <textarea rows="5" placeholder="How can we assist you?"></textarea>
+                    </div>
+                    <button type="submit" class="submit-btn">Send Message —</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer class="main-footer reveal">
+        <div class="footer-grid">
+            <div class="footer-col brand-info">
+                <h2 class="footer-logo">EXPECTO</h2>
+                <p>Redefining modern luxury through organic symmetry and artisanal craftsmanship.</p>
+                <div class="footer-socials">
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-pinterest"></i></a>
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                </div>
+            </div>
+
+            <div class="footer-col">
+                <h4>Boutique</h4>
+                <ul>
+                    <li><a href="#">New Arrivals</a></li>
+                    <li><a href="#shop">The Collection</a></li>
+                    <li><a href="#">Exclusives</a></li>
+                    <li><a href="#">Sustainability</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col">
+                <h4>Concierge</h4>
+                <ul>
+                    <li><a href="#contact">Contact Us</a></li>
+                    <li><a href="#">Shipping & Returns</a></li>
+                    <li><a href="#">Size Guide</a></li>
+                    <li><a href="#">Care Instructions</a></li>
+                </ul>
+            </div>
+
+            <div class="footer-col newsletter">
+                <h4>Stay Connected</h4>
+                <p>Join our journal for early access to lookbooks and seasonal drops.</p>
+                <form class="footer-form">
+                    <input type="email" placeholder="Email Address">
+                    <button type="submit">Join</button>
+                </form>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2025 EXPECTO STUDIO. ALL RIGHTS RESERVED.</p>
+            <div class="legal-links">
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+            </div>
+        </div>
+    </footer>
+
+    <div id="cart-notify">Added to bag</div>
+
+    <script src="./assets/js/all.min.js"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>
